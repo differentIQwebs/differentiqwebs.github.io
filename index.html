@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="2026-12-06-a">
+<meta name="build" content="2026-12-06-b">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DifferentIQwebs | New websites, fixes and SEO</title>
 <meta name="description" content="New websites from $100, fixes for existing sites, and SEO to help customers find you on Google.">
@@ -248,6 +248,52 @@ body{background:radial-gradient(circle at 8% 0,#ffd3b8 0,transparent 42%),radial
 .nc .go:after{content:"\2192"}
 .nc .go:hover{background:var(--c)}
 @media(prefers-reduced-motion:reduce){.nc,.nc .go{transition:none}.nc:hover{transform:none}}
+
+/* yummy card colours: vivid but readable (all text colours pass 4.5:1) */
+.card:not(.or):not(.te){--t:var(--ord);--s:#fff}
+.card:not(.or):not(.te) h3{color:var(--t)}
+.card:not(.or):not(.te){border-top:5px solid var(--t);background:linear-gradient(180deg,var(--s),#fff 62%)}
+.card:not(.or):not(.te) .num{background:var(--t);color:#fff}
+.card:not(.or):not(.te) .price{color:var(--t)}
+.card:not(.or):not(.te) li:before{background:var(--t);opacity:1}
+.svc:not(.or) .from{color:var(--t)}
+.card:not(.or):not(.te) strong,.card:not(.or):not(.te) b{color:var(--t)}
+
+/* the 8 niche cards: each gets its own deep colour + soft tint */
+.niches .nc{border-top:6px solid var(--c);background:linear-gradient(180deg,var(--s),#fff 58%)}
+.niches .nc:nth-child(1){--t:#be185d;--s:#fde7f3}
+.niches .nc:nth-child(2){--t:#1d4ed8;--s:#e3ecff}
+.niches .nc:nth-child(3){--t:#047857;--s:#d9f7ea}
+.niches .nc:nth-child(4){--t:#a44a06;--s:#fff1cf}
+.niches .nc:nth-child(5){--t:#6d28d9;--s:#efe6ff}
+.niches .nc:nth-child(6){--t:#b53a0a;--s:#ffe8d9}
+.niches .nc:nth-child(7){--t:#0f766e;--s:#d7f5f1}
+.niches .nc:nth-child(8){--t:#4338ca;--s:#e6e8ff}
+.nc .no{background:var(--t)}
+.nc .chips span{background:#fff;color:var(--t);border:1.5px solid var(--c)}
+.nc .nn{color:var(--t);font-weight:700}
+.nc .go{background:var(--t)}
+.nc .go:hover{background:var(--dark)}
+
+/* other cards */
+#services .grid>.card:nth-child(1){--t:#0f766e;--s:#d7f5f1}
+#packages .grid>.card:nth-child(1){--t:#be185d;--s:#fde7f3}
+#packages .grid>.card:nth-child(4){--t:#6d28d9;--s:#efe6ff}
+.steps .card:nth-child(1){--t:#1d4ed8;--s:#e3ecff}
+.steps .card:nth-child(2){--t:#047857;--s:#d9f7ea}
+.steps .card:nth-child(3){--t:#b53a0a;--s:#ffe8d9}
+.steps .card:nth-child(4){--t:#be185d;--s:#fde7f3}
+.card.about:not(.or):not(.te){--t:#4338ca;--s:#e6e8ff}
+#testimonials .card{--t:#831843;border-top:5px solid #ff5ca8}
+.rev .card.form:not(.or):not(.te){--t:#be185d;--s:#fde7f3}
+
+/* coloured cards keep their own text, just a touch richer */
+.card.or h3,.card.or .price{color:#2a0f00}
+@media(prefers-reduced-motion:reduce){.nc .go{transition:none}}
+
+/* Before/After illustration: label was clipped by the browser-mockup .bar style */
+.svc .bar{background:transparent;padding:0;color:var(--ink);grid-template-columns:56px 1fr}
+.svc .bar span{margin:0;padding:0;background:none;border-radius:0}
 </style>
 </head>
 <body>
