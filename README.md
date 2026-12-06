@@ -38,3 +38,6 @@ demo-law, demo-restaurant, demo-clinic, demo-shop, demo-portfolio, demo-startup,
 
 ## Logo
 favicon.svg (the original logo) is the browser icon and apple-touch icon, logo.svg is a 512px copy for social profiles and Google.
+
+## Domain
+Live at https://differentiqwebs.github.io/ (GitHub user site, repo named differentiqwebs.github.io). If you later buy a custom domain, replace differentiqwebs.github.io in index.html, robots.txt, sitemap.xml and .well-known/security.txt.
